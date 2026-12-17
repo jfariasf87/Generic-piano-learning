@@ -1,0 +1,13 @@
+# Rust build output
+/target/
+
+# Android build output (android/build.sh)
+/android/out/
+*.apk
+*.idsig
+
+# Bluetooth tool build output (bluetooth/build.cmd)
+/bluetooth/*.exe
+
+# Raw Bluetooth recordings (contain traffic from every nearby device)
+*.etl
