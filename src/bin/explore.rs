@@ -1,4 +1,5 @@
 //! Shows every raw message the keyboard sends, so we can learn what its keys, buttons and pedal do.
+use generic_piano_learning::midi_in::{inputs, pick};
 use midir::MidiInput;
 use std::time::{Duration, Instant};
 
@@ -24,15 +25,17 @@ fn main() {
     let start = Instant::now();
     loop {
         let Ok(mi) = MidiInput::new("explore") else { return };
-        let found = mi.ports().into_iter().find(|p| mi.port_name(p).is_ok_and(|n| n.contains("GENERAL")));
-        if let Some(p) = found {
+        let ports = mi.ports();
+        let names: Vec<String> = ports.iter().map(|p| mi.port_name(p).unwrap_or_default()).collect();
+        if let Some(i) = pick(&names, None) {
+            let (p, name) = (&ports[i], names[i].clone());
             let t = move || start.elapsed().as_secs_f64();
-            if let Ok(_c) = mi.connect(&p, "in", move |_, m, _| if !m.is_empty() {
+            if let Ok(_c) = mi.connect(p, "in", move |_, m, _| if !m.is_empty() {
                 let hex: Vec<_> = m.iter().take(48).map(|b| format!("{b:02x}")).collect();
                 println!("{:8.2} {:42} [{}]", t(), describe(m), hex.join(" "));
             }, ()) {
-                println!("{:8.2} logging", start.elapsed().as_secs_f64());
-                while MidiInput::new("scan").is_ok_and(|m| m.ports().iter().any(|p| m.port_name(p).is_ok_and(|n| n.contains("GENERAL")))) {
+                println!("{:8.2} logging {name}", start.elapsed().as_secs_f64());
+                while inputs().contains(&name) {
                     std::thread::sleep(Duration::from_millis(500));
                 }
                 println!("{:8.2} keyboard gone", start.elapsed().as_secs_f64());

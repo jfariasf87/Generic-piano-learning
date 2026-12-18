@@ -1,0 +1,367 @@
+# English texts. One entry per line: key = text. Placeholders: {name}. A literal brace: {{.
+# Counted texts have key.one (n = 1) and key.other. Sentence case, no exclamation marks.
+
+# ---- song files (finish the sentence "“name.mid” could not be opened: ...")
+error.no_piano = there are no piano notes in it
+error.too_long = it is far too long to be a song
+error.open = it cannot be opened ({why})
+error.read = it cannot be read ({why})
+error.too_big = it is larger than 16 MB
+error.not_midi = it is not a MIDI file
+error.cut_off = the file is cut off
+error.header = its header is damaged
+error.track = a track is damaged
+error.too_many_bars = it has more than 10,000 bars
+error.too_many = it has more than a million notes
+
+# ---- built-in pieces (composers' names stay as they are)
+song.ode = Ode to Joy
+song.prelude = Prelude in C
+
+# ---- keys and moving songs by octaves
+key.major = {root} major
+key.minor = {root} minor
+shift.down1 = an octave lower
+shift.down2 = two octaves lower
+shift.down3 = three octaves lower
+shift.up1 = an octave higher
+shift.up2 = two octaves higher
+shift.up3 = three octaves higher
+fit.yes = Yes
+fit.left_only = Left hand only
+fit.right_only = Right hand only
+fit.outside.one = {n} note outside
+fit.outside.other = {n} notes outside
+
+# ---- chords in free play: "A minor 7" next to the symbol "Am7"
+chord.major = {root} major
+chord.minor = {root} minor
+chord.dom7 = {root} 7
+chord.maj7 = {root} major 7
+chord.m7 = {root} minor 7
+chord.dim = {root} diminished
+chord.aug = {root} augmented
+chord.sus4 = {root} sus 4
+chord.sus2 = {root} sus 2
+chord.m_maj7 = {root} minor major 7
+chord.m7b5 = {root} half-diminished 7
+chord.dim7 = {root} diminished 7
+chord.6 = {root} 6
+chord.m6 = {root} minor 6
+chord.add9 = {root} add 9
+chord.9 = {root} 9
+chord.maj9 = {root} major 9
+chord.m9 = {root} minor 9
+chord.over = {chord} over {bass}
+
+# ---- next up: a list of phrases joined by commas, "Ode to Joy, bars 10 to 12, at ♩ = 65, an octave lower"
+next.start = Start here: {title}
+next.new = New: {title}
+next.again = Play it again: {title}
+next.bar = bar {bar}
+next.bars = bars {from} to {to}
+next.left_only = left hand only
+next.right_only = right hand only
+next.tempo = at {tempo}
+
+# ---- timing (review) and the coach's loop
+timing.faster = You speed up in bars {from} to {to}
+timing.slower = You slow down in bars {from} to {to}
+timing.faster_two = You speed up in bars {from} and {to}
+timing.slower_two = You slow down in bars {from} and {to}
+timing.early = Your notes land about {ms} ms early
+timing.late = Your notes land about {ms} ms late
+timing.steady = Steady tempo
+coach.bar = Bar {bar} at {tempo}
+coach.bars = Bars {from}–{to} at {tempo}
+reading.piece = Level {level} piece
+
+# ---- settings panel
+settings.language = Language
+settings.names = Note names
+settings.letters = C D E
+settings.solfege = Do Re Mi
+settings.attached = Keys attached
+attached.all = All 88
+attached.left = Left half
+attached.right = Right half
+settings.tags = Tags on falling notes
+settings.tag_note = Note
+settings.tag_finger = Finger
+settings.tag_off = Off
+settings.help_note = {c4} is the key {c} in octave 4, the middle of the piano.
+settings.help_finger = 1 is your thumb, 5 your little finger, in both hands.
+settings.help_off = Plain notes: only their place shows the key.
+settings.fingering = Finger numbers on the score
+settings.finger_off = Off
+settings.finger_moves = Where the hand moves
+settings.finger_all = Every note
+settings.finger_mistakes = Finger numbers where I make mistakes
+settings.fit = Move songs to fit my keys
+settings.fade = Fade out notes I already know
+settings.count_in = Count in before playing
+settings.hear_other = Hear the hand I am not playing
+settings.on_open = When a song opens
+settings.open_ask = Ask
+settings.open_wait = Wait for me
+settings.open_keep = Keep going
+settings.sound = Sound
+settings.direct = Direct · ~{ms} ms
+settings.shared = Shared · ~{ms} ms
+settings.direct_help = Fastest, but other apps cannot play sound.
+settings.shared_help = Other apps can play sound at the same time.
+settings.measured.one = Measured: {ms} ms from key to sound (1 key).
+settings.measured.other = Measured: {ms} ms from key to sound ({n} keys).
+settings.measure_hint = Play a few keys to measure the delay.
+settings.no_direct = Direct mode is not available, so sound is shared.
+settings.sound_failed = The sound output could not be opened.
+settings.follow = Advanced: also follow
+settings.follow_off = Nothing
+settings.follow_dynamics = Dynamics
+settings.follow_pedal = Pedal
+settings.follow_both = Both
+settings.follow_help = Shows them in the falling notes.
+settings.follow_accuracy = Never changes your accuracy.
+settings.follow_help_pedal = In the falling notes and in the results.
+settings.follow_pedal_sound = Your pedal sounds for both hands.
+settings.follow_dynamics_touch = Loudness is judged against your own soft and loud.
+
+# ---- the question when a song opens
+ask.title = How do you want to play?
+ask.wait = Wait for me
+ask.wait_help = The song stops at each note until you play it. Best for learning a new piece.
+ask.keep = Keep going
+ask.keep_help = The song keeps time and goes on without you. Best for the rhythm.
+ask.remember = Remember my choice
+ask.later = You can change it in settings.
+
+# ---- lists: "C4, E4 and G4"
+list.and = {rest} and {last}
+
+# ---- screen names (also on the back buttons)
+library.title = Songs
+review.title = Review
+free.title = Free play
+
+# ---- player
+player.bars.one = {n} bar
+player.bars.other = {n} bars
+tempo.bpm = ♩ = {bpm}
+tempo.bpm_dotted = ♩. = {bpm}
+player.nothing_weak = No mistakes to practise here
+player.clean_now = Clean. Now at {tempo}
+player.weak_done = No mistakes left to practise
+player.waiting = Waiting for {notes}
+player.early = About {ms} ms early
+player.late = About {ms} ms late
+player.bar_of = Bar {bar} of {bars}
+player.listening = Listening · bar {bar} of {bars}
+coach.clean = {n} of {need} clean
+player.lost = Piano not found. Check the cable.
+player.listen = Press space to listen
+player.start_hand = Put your hand here and play the first notes
+player.start_hands = Put your hands here and play the first notes
+player.go_on = Play these notes to go on
+player.middle_c = {note}, middle C
+view.falling = Falling notes
+view.both = Both
+view.score = Score
+transport.wait = Wait for me
+transport.wait_short = Wait
+transport.i_play = I play
+transport.left = Left hand
+transport.left_short = Left
+transport.right = Right hand
+transport.right_short = Right
+transport.left_tiny = Left
+transport.right_tiny = Right
+transport.tempo = Tempo
+transport.metronome = Metronome
+transport.listen = Listen
+transport.practise = Practise
+
+# ---- the practice panel under the transport's Practise button: bars, from a tempo up to another, clean plays per tempo
+practice.bars = Bars
+practice.to = to
+practice.mistakes = My mistakes
+practice.drag = Or drag across the bars above.
+practice.start = Starting tempo
+practice.goal = Final tempo
+practice.need = Clean plays before it goes faster
+practice.start_button = Start
+practice.stop = Stop practising
+practice.done_bar = Bar {bar} is clean at {tempo}
+practice.done_bars = Bars {from} to {to} are clean at {tempo}
+
+# ---- free play
+error.write = it cannot be written ({why})
+free.last_session = Last session
+free.song = Free play
+free.lost = Your last session is lost: {why}.
+free.keep = Keep as a song
+free.kept = Kept
+free.kept_as = Kept as “{title}”
+free.not_kept = This could not be kept: {why}.
+free.hear = Hear it back
+free.nothing_yet = Nothing played yet
+free.played = {time} played
+free.invite = Play anything. It is remembered for you.
+
+# ---- review
+review.silent = No notes were played. To only listen to the song, press Listen.
+review.why_mistakes_one = Most of the mistakes are in it.
+review.why_mistakes = Most of the mistakes are there.
+review.why_weakest_one = It gives you the most trouble.
+review.why_weakest = They give you the most trouble.
+review.next_bar = Practise bar {bar} next.
+review.next_bars = Practise bars {from} to {to} next.
+review.advice_in_time = Play it without waiting next. The notes are there, now the rhythm.
+review.advice_again = Play it once more at this tempo. No single bar stands out.
+review.advice_faster = Play it at {tempo} next. At this tempo no bar gives you trouble.
+review.advice_both = Put both hands together next. No bar gives this hand trouble.
+review.advice_done = No bar gives you trouble. Play it again another day so that it stays.
+review.right.one = {right} of {n} note right.
+review.right.other = {right} of {n} notes right.
+review.right_extra.one = {right} of {n} note right, {extra} wrong.
+review.right_extra.other = {right} of {n} notes right, {extra} wrong.
+review.waited = The song waited longest in bar {bar}: {secs} seconds.
+review.missed_keys = Missed most often: {notes}, ringed on the piano below.
+review.best = Your best so far is {best}.
+review.take_of = Your take of {title}
+review.left = left hand
+review.right_hand = right hand
+review.both = both hands
+review.sub = {key}, {hands}, {tempo}
+review.sub_wait = {key}, {hands}, {tempo}, waiting for you
+review.of_notes = accuracy
+review.of_notes_from = accuracy from bar {bar}
+review.from_bar = From bar {bar}
+review.not_kept_part = You took over in the middle, so this take is not kept among your results.
+review.not_kept_wait = "Wait for me" changed during the song, so this take is not kept among your results.
+review.completed = Completed
+review.wrong_notes.one = with {n} wrong note
+review.wrong_notes.other = with {n} wrong notes
+review.no_wrong_notes = without a wrong note
+review.do_bar = Practise bar {bar}
+review.do_bars = Practise bars {from} to {to}
+review.do_in_time = Play it in time
+review.do_faster = Play it at {tempo}
+review.do_both = Play with both hands
+review.again = Play again
+review.hear = Hear my take
+review.notes = Notes you played
+review.early = Early
+review.late = Late
+review.bar = Bar
+review.takes = Last takes: {list}
+review.extra = Wrong
+review.advice_tempo = {timing}. Play it again with the metronome and keep to its beat.
+review.missed = Missed
+review.pedal = Pedal
+review.dynamics = Dynamics
+review.to_practise = Bars to practise
+review.span = {from}–{to}
+review.choose_bar = Choose bar {bar}
+review.choose_bars = Choose bars {from} to {to}
+
+# ---- library
+library.song = Song
+library.map = Notes over time
+library.length = Length
+library.fits = Fits your keys
+library.best = Best result
+library.refusal = “{name}” could not be opened: {why}.
+library.unfinished = Not finished yet
+library.completed = Completed
+library.unplayed = Not played yet
+library.app_right = The app plays the right hand.
+library.app_left = The app plays the left hand.
+library.quiet_right = The right hand stays silent.
+library.quiet_left = The left hand stays silent.
+library.least_known = These are the bars where you make the most mistakes.
+library.none_weak = Nothing you have practised gives you trouble right now.
+library.today = No bar gives you trouble right now. You last played it today.
+library.yesterday = No bar gives you trouble right now. You last played it yesterday.
+library.days_ago = No bar gives you trouble right now. You last played it {days} days ago.
+library.open = Open MIDI file
+library.read = Read something new
+library.free = Play freely
+library.practise = Practise
+library.next_up = Next up: {text}
+library.own_files = Your MIDI files
+library.drop = Drop them anywhere in this window.
+
+# ---- the piano state in every header
+widgets.connected = Piano connected
+widgets.not_found = Piano not found
+widgets.pedal = Pedal
+
+# ---- read something new (the screen's title is library.read)
+reading.missed.one = {n} note missed
+reading.missed.other = {n} notes missed
+reading.wrong.one = {n} wrong key
+reading.wrong.other = {n} wrong keys
+reading.all_right = Every note right.
+reading.result = {percent} right, {slips}.
+reading.level_up = Next piece: level {level}, a little harder.
+reading.level_down = Next piece: level {level}, a little easier.
+reading.one_more = One more like this and you move up to level {level}.
+reading.ready_hand = Look it over, put your hand on the marked keys, then start playing.
+reading.ready_hands = Look it over, put your hands on the marked keys, then start playing.
+reading.paused_hand = Put your hand on the marked keys and play on from here.
+reading.paused_hands = Put your hands on the marked keys and play on from here.
+reading.lost = The piece goes on when the piano is back.
+reading.next = Next: {notes}
+reading.show_key = Show the key if I get stuck
+reading.show_key_short = Show key
+reading.show_key_tiny = Show key
+reading.new = New piece
+reading.level = Level {level}
+reading.last = Last pieces: {list}
+
+# ---- window, start-up, keys attached found by playing
+win.filter = MIDI files
+main.error = Generic Piano Learning could not start
+found.right = Right half found
+found.left = Left half found
+
+# ---- following the pedal (advanced mode): the review line, the live hint. Never part of the accuracy.
+pedal.fine = Every change on time.
+pedal.late = Lifted late in bars {from} to {to}: the harmonies run together.
+pedal.late_one = Lifted late in bar {bar}: the harmonies run together.
+pedal.early = Lifted early in bars {from} to {to}: there is a gap before the chord.
+pedal.early_one = Lifted early in bar {bar}: there is a gap before the chord.
+pedal.held = Not changed in bars {from} to {to}.
+pedal.held_one = Not changed in bar {bar}.
+pedal.down_late = Went down late in bars {from} to {to}: the chord was not caught.
+pedal.down_late_one = Went down late in bar {bar}: the chord was not caught.
+pedal.not_lifted = Not lifted at the end of bars {from} to {to}.
+pedal.not_lifted_one = Not lifted at the end of bar {bar}.
+pedal.none = No pedal in bars {from} to {to}.
+pedal.none_one = No pedal in bar {bar}.
+pedal.unseen = No pedal was seen.
+pedal.on_time.one = {right} of {n} change on time.
+pedal.on_time.other = {right} of {n} changes on time.
+pedal.press_once = Press the pedal once so the app knows it is there.
+pedal.hint_late = You lift the pedal late.
+pedal.hint_early = You lift the pedal before the chord.
+pedal.hint_held = You do not change the pedal.
+pedal.hint_down_late = You press the pedal again too late.
+
+# ---- following dynamics (advanced mode): the review line. Never part of the accuracy. {mark} is a music sign (p, mf, f).
+dynamics.fine = Dynamics as written.
+dynamics.flat = Everything came out at one loudness.
+dynamics.softer = Bars {from} to {to} should be softer ({mark}).
+dynamics.softer_one = Bar {bar} should be softer ({mark}).
+dynamics.louder = Bars {from} to {to} should be louder ({mark}).
+dynamics.louder_one = Bar {bar} should be louder ({mark}).
+dynamics.no_cresc = The crescendo in bars {from} to {to} did not grow.
+dynamics.no_cresc_one = The crescendo in bar {bar} did not grow.
+dynamics.no_dim = The diminuendo in bars {from} to {to} did not fade.
+dynamics.no_dim_one = The diminuendo in bar {bar} did not fade.
+dynamics.covered_left = The left hand covers the melody in bars {from} to {to}.
+dynamics.covered_left_one = The left hand covers the melody in bar {bar}.
+dynamics.covered_right = The right hand covers the melody in bars {from} to {to}.
+dynamics.covered_right_one = The right hand covers the melody in bar {bar}.
+dynamics.narrow = These keys hardly tell soft from loud. Dynamics are followed loosely.
+dynamics.unheard = The computer keyboard has no loudness: nothing to follow.

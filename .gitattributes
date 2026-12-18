@@ -1,0 +1,2 @@
+# Text files keep LF line endings on every system; git finds binary files (the sound font, pictures) on its own.
+* text=auto eol=lf

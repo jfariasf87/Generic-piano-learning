@@ -1,0 +1,367 @@
+# Textos en español. Una entrada por línea: clave = texto. Huecos: {nombre}. Una llave literal: {{.
+# Los textos con número tienen clave.one (n = 1) y clave.other. Se trata de tú, sin exclamaciones.
+
+# ---- archivos de canciones (terminan la frase "No se pudo abrir “nombre.mid”: ...")
+error.no_piano = no tiene notas de piano
+error.too_long = es demasiado largo para ser una canción
+error.open = no se puede abrir ({why})
+error.read = no se puede leer ({why})
+error.too_big = ocupa más de 16 MB
+error.not_midi = no es un archivo MIDI
+error.cut_off = el archivo está cortado
+error.header = la cabecera está dañada
+error.track = una pista está dañada
+error.too_many_bars = tiene más de 10.000 compases
+error.too_many = tiene más de un millón de notas
+
+# ---- piezas incluidas (los nombres de los compositores no se traducen)
+song.ode = Himno a la alegría
+song.prelude = Preludio en Do
+
+# ---- tonalidades y cambios de octava
+key.major = {root} mayor
+key.minor = {root} menor
+shift.down1 = una octava más abajo
+shift.down2 = dos octavas más abajo
+shift.down3 = tres octavas más abajo
+shift.up1 = una octava más arriba
+shift.up2 = dos octavas más arriba
+shift.up3 = tres octavas más arriba
+fit.yes = Sí
+fit.left_only = Solo mano izquierda
+fit.right_only = Solo mano derecha
+fit.outside.one = {n} nota fuera
+fit.outside.other = {n} notas fuera
+
+# ---- acordes al tocar libremente: "La menor 7" junto al cifrado "Lam7"
+chord.major = {root} mayor
+chord.minor = {root} menor
+chord.dom7 = {root} 7
+chord.maj7 = {root} mayor 7
+chord.m7 = {root} menor 7
+chord.dim = {root} disminuido
+chord.aug = {root} aumentado
+chord.sus4 = {root} sus 4
+chord.sus2 = {root} sus 2
+chord.m_maj7 = {root} menor con 7 mayor
+chord.m7b5 = {root} semidisminuido
+chord.dim7 = {root} disminuido 7
+chord.6 = {root} 6
+chord.m6 = {root} menor 6
+chord.add9 = {root} add 9
+chord.9 = {root} 9
+chord.maj9 = {root} mayor 9
+chord.m9 = {root} menor 9
+chord.over = {chord} con bajo en {bass}
+
+# ---- lo siguiente: frases unidas por comas, "Himno a la alegría, compases 10 a 12, a ♩ = 65, una octava más abajo"
+next.start = Empieza por aquí: {title}
+next.new = Nueva: {title}
+next.again = Tócala otra vez: {title}
+next.bar = compás {bar}
+next.bars = compases {from} a {to}
+next.left_only = solo mano izquierda
+next.right_only = solo mano derecha
+next.tempo = a {tempo}
+
+# ---- ritmo (repaso) y el bucle del profesor
+timing.faster = Aceleras en los compases {from} a {to}
+timing.slower = Frenas en los compases {from} a {to}
+timing.faster_two = Aceleras en los compases {from} y {to}
+timing.slower_two = Frenas en los compases {from} y {to}
+timing.early = Tus notas llegan unos {ms} ms antes de tiempo
+timing.late = Tus notas llegan unos {ms} ms tarde
+timing.steady = Pulso estable
+coach.bar = Compás {bar} a {tempo}
+coach.bars = Compases {from}–{to} a {tempo}
+reading.piece = Pieza de nivel {level}
+
+# ---- panel de ajustes
+settings.language = Idioma
+settings.names = Nombre de las notas
+settings.letters = C D E
+settings.solfege = Do Re Mi
+settings.attached = Teclas conectadas
+attached.all = Las 88
+attached.left = Mitad izquierda
+attached.right = Mitad derecha
+settings.tags = Etiqueta en las notas que caen
+settings.tag_note = Nota
+settings.tag_finger = Dedo
+settings.tag_off = Nada
+settings.help_note = {c4} es el {c} de la octava 4, en el centro del piano.
+settings.help_finger = 1 es el pulgar y 5 el meñique, en las dos manos.
+settings.help_off = Notas sin etiqueta: su posición indica la tecla.
+settings.fingering = Digitación en la partitura
+settings.finger_off = No
+settings.finger_moves = Donde cambia la mano
+settings.finger_all = En cada nota
+settings.finger_mistakes = Digitación donde me equivoco
+settings.fit = Adaptar las canciones a mis teclas
+settings.fade = Atenuar las notas que ya me sé
+settings.count_in = Contar antes de empezar
+settings.hear_other = Oír la mano que no toco
+settings.on_open = Al abrir una canción
+settings.open_ask = Preguntar
+settings.open_wait = Espérame
+settings.open_keep = Sigue
+settings.sound = Sonido
+settings.direct = Directo · ~{ms} ms
+settings.shared = Compartido · ~{ms} ms
+settings.direct_help = Lo más rápido, pero otras aplicaciones no suenan.
+settings.shared_help = Las demás aplicaciones pueden sonar a la vez.
+settings.measured.one = Medido: {ms} ms de la tecla al sonido (1 tecla).
+settings.measured.other = Medido: {ms} ms de la tecla al sonido ({n} teclas).
+settings.measure_hint = Toca unas teclas para medir el retardo.
+settings.no_direct = El modo directo no está disponible: el sonido se comparte.
+settings.sound_failed = No se pudo abrir la salida de sonido.
+settings.follow = Avanzado: seguir también
+settings.follow_off = Nada
+settings.follow_dynamics = Dinámica
+settings.follow_pedal = Pedal
+settings.follow_both = Ambos
+settings.follow_help = Se muestran en las notas que caen.
+settings.follow_accuracy = Nunca cambia tu precisión.
+settings.follow_help_pedal = En las notas que caen y en los resultados.
+settings.follow_pedal_sound = Tu pedal suena para las dos manos.
+settings.follow_dynamics_touch = La intensidad se mide con tu suave y tu fuerte.
+
+# ---- la pregunta al abrir una canción
+ask.title = ¿Cómo quieres tocar?
+ask.wait = Espérame
+ask.wait_help = La canción se para en cada nota hasta que la toques. Lo mejor para aprender una pieza nueva.
+ask.keep = Sigue sin esperarme
+ask.keep_help = La canción lleva el tempo y sigue aunque no toques. Lo mejor para el ritmo.
+ask.remember = Recordar mi elección
+ask.later = Puedes cambiarlo en los ajustes.
+
+# ---- listas: "Do4, Mi4 y Sol4"
+list.and = {rest} y {last}
+
+# ---- nombres de las pantallas (también en los botones de volver)
+library.title = Canciones
+review.title = Resultado
+free.title = Tocar libremente
+
+# ---- reproductor
+player.bars.one = {n} compás
+player.bars.other = {n} compases
+tempo.bpm = ♩ = {bpm}
+tempo.bpm_dotted = ♩. = {bpm}
+player.nothing_weak = Aquí no hay fallos que repasar
+player.clean_now = Sin fallos. Ahora a {tempo}
+player.weak_done = Ya no quedan fallos que repasar
+player.waiting = Esperando {notes}
+player.early = Unos {ms} ms antes de tiempo
+player.late = Unos {ms} ms tarde
+player.bar_of = Compás {bar} de {bars}
+player.listening = Escuchando · compás {bar} de {bars}
+coach.clean = {n} de {need} sin fallos
+player.lost = No se encuentra el piano. Revisa el cable.
+player.listen = Pulsa espacio para escuchar
+player.start_hand = Pon la mano aquí y toca las primeras notas
+player.start_hands = Pon las manos aquí y toca las primeras notas
+player.go_on = Toca estas notas para seguir
+player.middle_c = {note}, Do central
+view.falling = Notas que caen
+view.both = Las dos
+view.score = Partitura
+transport.wait = Espérame
+transport.wait_short = Espera
+transport.i_play = Toco yo
+transport.left = Mano izquierda
+transport.left_short = Izquierda
+transport.right = Mano derecha
+transport.right_short = Derecha
+transport.left_tiny = Izda.
+transport.right_tiny = Dcha.
+transport.tempo = Tempo
+transport.metronome = Metrónomo
+transport.listen = Escuchar
+transport.practise = Practicar
+
+# ---- el panel de práctica bajo el botón Practicar: compases, de un tempo a otro, veces sin fallos por tempo
+practice.bars = Compases
+practice.to = a
+practice.mistakes = Mis fallos
+practice.drag = O arrastra sobre los compases de arriba.
+practice.start = Tempo inicial
+practice.goal = Tempo final
+practice.need = Veces sin fallos para ir más rápido
+practice.start_button = Empezar
+practice.stop = Dejar de practicar
+practice.done_bar = El compás {bar} ya sale sin fallos a {tempo}
+practice.done_bars = Los compases {from} a {to} ya salen sin fallos a {tempo}
+
+# ---- tocar libremente
+error.write = no se puede escribir ({why})
+free.last_session = Última sesión
+free.song = Improvisación
+free.lost = Se ha perdido tu última sesión: {why}.
+free.keep = Guardar como canción
+free.kept = Guardada
+free.kept_as = Guardada como “{title}”
+free.not_kept = No se pudo guardar: {why}.
+free.hear = Escucharme
+free.nothing_yet = Aún no has tocado nada
+free.played = Has tocado {time}
+free.invite = Toca lo que quieras. Todo queda guardado.
+
+# ---- repaso
+review.silent = No has tocado ninguna nota. Si solo quieres escuchar la canción, pulsa Escuchar.
+review.why_mistakes_one = Ahí está la mayoría de los fallos.
+review.why_mistakes = Ahí está la mayoría de los fallos.
+review.why_weakest_one = Es el que más te cuesta.
+review.why_weakest = Son los que más te cuestan.
+review.next_bar = Ahora practica el compás {bar}.
+review.next_bars = Ahora practica los compases {from} a {to}.
+review.advice_in_time = Ahora tócala sin que te espere. Las notas ya están; ahora, el ritmo.
+review.advice_again = Tócala otra vez a este tempo. Ningún compás destaca por sus fallos.
+review.advice_faster = Ahora tócala a {tempo}. A este tempo ningún compás te da problemas.
+review.advice_both = Ahora junta las dos manos. Con esta mano ningún compás te da problemas.
+review.advice_done = Ningún compás te da problemas. Vuelve a tocarla otro día para no olvidarla.
+review.right.one = {right} de {n} nota correcta.
+review.right.other = {right} de {n} notas correctas.
+review.right_extra.one = {right} de {n} nota correcta. Equivocadas: {extra}.
+review.right_extra.other = {right} de {n} notas correctas. Equivocadas: {extra}.
+review.waited = La canción te ha esperado sobre todo en el compás {bar}: {secs} segundos.
+review.missed_keys = Las que más has fallado: {notes}, marcadas en el piano de abajo.
+review.best = Tu mejor resultado hasta ahora es {best}.
+review.take_of = Tu interpretación de {title}
+review.left = mano izquierda
+review.right_hand = mano derecha
+review.both = las dos manos
+review.sub = {key}, {hands}, {tempo}
+review.sub_wait = {key}, {hands}, {tempo}, esperándote
+review.of_notes = de precisión
+review.of_notes_from = de precisión desde el compás {bar}
+review.from_bar = Desde el compás {bar}
+review.not_kept_part = Has empezado a mitad de la canción, así que esta vez no se guarda entre tus resultados.
+review.not_kept_wait = «Espérame» ha cambiado durante la canción, así que esta vez no se guarda entre tus resultados.
+review.completed = Completada
+review.wrong_notes.one = con {n} nota equivocada
+review.wrong_notes.other = con {n} notas equivocadas
+review.no_wrong_notes = sin ninguna nota equivocada
+review.do_bar = Practicar el compás {bar}
+review.do_bars = Practicar los compases {from} a {to}
+review.do_in_time = Tocar sin que me espere
+review.do_faster = Tocar a {tempo}
+review.do_both = Tocar con las dos manos
+review.again = Tocar otra vez
+review.hear = Escucharme
+review.notes = Las notas que has tocado
+review.early = Pronto
+review.late = Tarde
+review.bar = Compás
+review.takes = Últimos intentos: {list}
+review.extra = Equivocadas
+review.advice_tempo = {timing}. Tócala otra vez con el metrónomo y sigue su pulso.
+review.missed = Falladas
+review.pedal = Pedal
+review.dynamics = Dinámica
+review.to_practise = Compases para practicar
+review.span = {from}–{to}
+review.choose_bar = Elegir el compás {bar}
+review.choose_bars = Elegir los compases {from} a {to}
+
+# ---- biblioteca
+library.song = Canción
+library.map = Mapa de notas
+library.length = Duración
+library.fits = Cabe en tus teclas
+library.best = Mejor resultado
+library.refusal = No se pudo abrir “{name}”: {why}.
+library.unfinished = Sin terminar
+library.completed = Completada
+library.unplayed = Aún sin tocar
+library.app_right = La app toca la mano derecha.
+library.app_left = La app toca la mano izquierda.
+library.quiet_right = La mano derecha no suena.
+library.quiet_left = La mano izquierda no suena.
+library.least_known = Son los compases donde más fallas.
+library.none_weak = Ahora mismo llevas bien todo lo que has practicado.
+library.today = Ahora mismo ningún compás te da problemas. La tocaste hoy.
+library.yesterday = Ahora mismo ningún compás te da problemas. La tocaste ayer.
+library.days_ago = Ahora mismo ningún compás te da problemas. La tocaste hace {days} días.
+library.open = Abrir archivo MIDI
+library.read = Leer algo nuevo
+library.free = Tocar libremente
+library.practise = Practicar
+library.next_up = Siguiente: {text}
+library.own_files = Tus archivos MIDI
+library.drop = Arrástralos a cualquier parte de esta ventana.
+
+# ---- el estado del piano en todas las cabeceras
+widgets.connected = Piano conectado
+widgets.not_found = Piano no encontrado
+widgets.pedal = Pedal
+
+# ---- leer algo nuevo (el título de la pantalla es library.read)
+reading.missed.one = {n} nota fallada
+reading.missed.other = {n} notas falladas
+reading.wrong.one = {n} tecla equivocada
+reading.wrong.other = {n} teclas equivocadas
+reading.all_right = Todas las notas correctas.
+reading.result = {percent} de acierto, {slips}.
+reading.level_up = Siguiente pieza: nivel {level}, un poco más difícil.
+reading.level_down = Siguiente pieza: nivel {level}, un poco más fácil.
+reading.one_more = Una más como esta y subes al nivel {level}.
+reading.ready_hand = Échale un vistazo, pon la mano en las teclas marcadas y empieza a tocar.
+reading.ready_hands = Échale un vistazo, pon las manos en las teclas marcadas y empieza a tocar.
+reading.paused_hand = Pon la mano en las teclas marcadas y sigue desde aquí.
+reading.paused_hands = Pon las manos en las teclas marcadas y sigue desde aquí.
+reading.lost = La pieza sigue cuando vuelva el piano.
+reading.next = Siguiente: {notes}
+reading.show_key = Mostrar la tecla si me atasco
+reading.show_key_short = Mostrar tecla
+reading.show_key_tiny = Pista
+reading.new = Pieza nueva
+reading.level = Nivel {level}
+reading.last = Últimas piezas: {list}
+
+# ---- ventana, arranque, mitad del teclado detectada al tocar
+win.filter = Archivos MIDI
+main.error = No se pudo iniciar Generic Piano Learning
+found.right = Mitad derecha detectada
+found.left = Mitad izquierda detectada
+
+# ---- seguir el pedal (modo avanzado): la línea del resumen y el aviso al tocar. Nunca cuenta en la precisión.
+pedal.fine = Todos los cambios a tiempo.
+pedal.late = Levantado tarde en los compases {from} a {to}: las armonías se mezclan.
+pedal.late_one = Levantado tarde en el compás {bar}: las armonías se mezclan.
+pedal.early = Levantado pronto en los compases {from} a {to}: queda un hueco antes del acorde.
+pedal.early_one = Levantado pronto en el compás {bar}: queda un hueco antes del acorde.
+pedal.held = Sin cambiar en los compases {from} a {to}.
+pedal.held_one = Sin cambiar en el compás {bar}.
+pedal.down_late = Bajó tarde en los compases {from} a {to}: no recogió el acorde.
+pedal.down_late_one = Bajó tarde en el compás {bar}: no recogió el acorde.
+pedal.not_lifted = Sin levantar al final de los compases {from} a {to}.
+pedal.not_lifted_one = Sin levantar al final del compás {bar}.
+pedal.none = Sin pedal en los compases {from} a {to}.
+pedal.none_one = Sin pedal en el compás {bar}.
+pedal.unseen = No se detectó ningún pedal.
+pedal.on_time.one = {right} de {n} cambio a tiempo.
+pedal.on_time.other = {right} de {n} cambios a tiempo.
+pedal.press_once = Pisa el pedal una vez para que la app sepa que está ahí.
+pedal.hint_late = Levantas el pedal tarde.
+pedal.hint_early = Levantas el pedal antes del acorde.
+pedal.hint_held = No cambias el pedal.
+pedal.hint_down_late = Vuelves a pisar el pedal demasiado tarde.
+
+# ---- seguir la dinámica (modo avanzado): la línea del resumen. Nunca cuenta en la precisión. {mark} es un signo musical (p, mf, f).
+dynamics.fine = Dinámica como está escrita.
+dynamics.flat = Todo sonó con la misma intensidad.
+dynamics.softer = Los compases {from} a {to} deberían sonar más suave ({mark}).
+dynamics.softer_one = El compás {bar} debería sonar más suave ({mark}).
+dynamics.louder = Los compases {from} a {to} deberían sonar más fuerte ({mark}).
+dynamics.louder_one = El compás {bar} debería sonar más fuerte ({mark}).
+dynamics.no_cresc = El crescendo de los compases {from} a {to} no creció.
+dynamics.no_cresc_one = El crescendo del compás {bar} no creció.
+dynamics.no_dim = El diminuendo de los compases {from} a {to} no se apagó.
+dynamics.no_dim_one = El diminuendo del compás {bar} no se apagó.
+dynamics.covered_left = La mano izquierda tapa la melodía en los compases {from} a {to}.
+dynamics.covered_left_one = La mano izquierda tapa la melodía en el compás {bar}.
+dynamics.covered_right = La mano derecha tapa la melodía en los compases {from} a {to}.
+dynamics.covered_right_one = La mano derecha tapa la melodía en el compás {bar}.
+dynamics.narrow = Estas teclas apenas distinguen suave de fuerte. La dinámica se sigue con margen.
+dynamics.unheard = El teclado del ordenador no tiene intensidad: no hay nada que seguir.

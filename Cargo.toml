@@ -1,8 +1,14 @@
 [package]
-name = "lexkeys"
+name = "generic-piano-learning"
 version = "0.1.0"
 edition = "2024"
-default-run = "lexkeys"
+license = "GPL-3.0-or-later"
+description = "Piano-learning app for Windows that listens to your MIDI keyboard: falling notes, a real score, practice and feedback."
+default-run = "generic-piano-learning"
+
+[features]
+# For the release download: the piano sound inside the program, so the .exe works on its own.
+embed-sound = []
 
 [dependencies]
 midir = "0.11.2"
