@@ -1,5 +1,9 @@
 # Generic Piano Learning
 
+Likely compatible with the generic Chinese keyboards that have MIDI over a USB-C port, like most of the split and
+foldable keyboards you find on Amazon today, sold as Lexington, under many other names or with no name at all. It was
+developed on one of them, and any keyboard that connects to a computer by USB as a MIDI device should work too.
+
 Learn piano with the MIDI keyboard you already have. Generic Piano Learning listens to your keys and shows the music
 two ways at once: notes falling onto a piano, and a real score with finger numbers. After every take it tells you in
 plain words what went wrong and which bars to practise.
@@ -30,9 +34,8 @@ plain words what went wrong and which bars to practise.
 
 ## Keyboards
 
-It was made for the generic foldable 88-key keyboards from China that are sold as Lexington, under many other names,
-or with no name at all. It was developed on one of them, and others of the same kind are likely to work. Any keyboard
-that connects to a computer by USB as a MIDI device should work too.
+It was developed on a foldable 88-key keyboard sold as Lexington. Before buying one, check that it says MIDI: on some
+keyboards the USB-C port only charges the battery.
 
 - Connect the keyboard with its USB cable. The app finds it on its own, and again after you unplug it and plug it back.
 - Playing with only one half of a foldable keyboard? Tell it which keys you have, and songs that need more are moved
